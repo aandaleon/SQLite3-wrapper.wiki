@@ -2,6 +2,8 @@
 
 ## Context
 
+**ADD CITATIONS**
+
 Transcriptome comparisons are an important aspect of genomics. These comparisons are commonly performed to examine differential gene expression across phenotypes, such as within a cell line before and after treatment with a drug or between tumor and normal tissue. Currently, the most popular method to collect and quantify transcriptomic data is with RNA-seq using next generation sequencing technology. However, RNA-seq data is prohibitively expensive to collect for many labs and RNA expression is largely based on the tissue of origin, and many tissues except for blood are difficult to obtain from study participants. Fortunately, large genomic consortia such as the Genotype-Tissue Expression Project (GTEx) have been generating and publishing genomic and transcriptomic data on various tissues such as adipose, coronary artery, and skeletal muscle in recently deceased donors. 
 
 ![](https://pic4.zhimg.com/v2-2198d981866c48ee3d0e3cb4b155f8f3_r.jpg)
