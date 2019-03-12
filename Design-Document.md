@@ -27,9 +27,9 @@ Paragraph 3:  Querying SQLite3
   * Querying examples
   * Pseudocode
   * Assign responsibilities
-    * Documentation
-    * SQL querying
-    * .csv parsing
+    * Documentation - Angela
+    * SQL querying - Carlee
+    * .csv parsing - Shreya
 * 3/19
 * 3/26
   * Group presentation
