@@ -1,6 +1,6 @@
 ## Overview
 
-Current methods of querying data from PrediXcan gene expression prediction models are tedious by command line and hard-coded in Python. Our project seeks to ease the process of .db file querying by specifying user inputs, such at R2 to filter genes by or a list of genes to query, and output a user-readable .csv file for parsing. Our method is written in Python3 and requires the libraries `argparse`, `sqlite3` and `pandas` and is operated through the command line.
+Current methods of querying data from PrediXcan gene expression prediction models are tedious by command line and hard-coded in Python. Our project seeks to ease the process of .db file querying by specifying user inputs, such at R2 to filter genes by or a list of genes to query and output a user-readable .csv file for parsing. Our method is written in Python3, requires the libraries `argparse`, `sqlite3` and `pandas` and is operated through the command line.
 
 ## Context
 
@@ -35,6 +35,7 @@ The PrediXcan models are stored as .db files, with most models available at [pre
 
 * 3/12
   * Querying in command line examples
+  * Download and become familiar with necessary software
   * Assign responsibilities
     * Documentation - Angela
     * SQL querying - Carlee
@@ -44,7 +45,7 @@ The PrediXcan models are stored as .db files, with most models available at [pre
   * Pseudocode
 * 3/26
   * **Group presentation**
-    * Background of project and overview
+    * Background and overview
   * **Repo check #1**
     * Querying with Python examples
   * Create main methods
@@ -72,6 +73,6 @@ The PrediXcan models are stored as .db files, with most models available at [pre
 
 ## Proposed Solution
 
-Our method will comprise two main parts and a wrapper around them. The first main part will be querying the .db file and will be primarily authored by Carlee Bettler. We will offer various user parameters customized to the type of analysis required. For example, if a user found a gene of interest they would like to further examine, the user could query all possible information on the gene, such as predictive performance of the model and all SNPs and their weights included. Alternatively, the user could desire information about the overall model, and could query the sample size and the gene names of all genes available. These queries will parsed from the command line by `argparse` and passed through commands from the Python `sqlite3` package, where the results will be stored as a `pandas` dataframe.
+Our method will comprise two main parts and a wrapper around them. The first main part will be querying the .db file and will be primarily authored by Carlee Bettler. We will offer various user parameters customized to the type of analysis required. For example, if a user found a gene of interest they would like to further examine, the user could query all possible information on the gene, such as the predictive performance of the model and all SNPs and their weights included. Alternatively, the user could desire information about the overall model and could query the sample size and the gene names of all genes available. These queries will be parsed from the command line by `argparse` and passed through commands from the Python `sqlite3` package, where the results will be stored as a `pandas` dataframe.
 
-The second main part of our method will further parse the SQLite3 output with user-specified parameters using methods within `pandas`. For example, a user may only want to retain information of genes with a cross-validation R2 of > 0.1 and specify this within the arguments so all mismatching data can be discarded. Another user may only want to keep genes on a certain chromosome, or find gene names for certain ENSG ids. This method will mainly focus on filtering the output from the first part, and will be primarily authored by Shreya Wadhwa. Main documentation, mentorship, and overall maintinence for the project will be performed by Angela Andaleon.
+The second main part of our method will further parse the SQLite3 output with user-specified parameters using methods within `pandas`. For example, a user may only want to retain information of genes with a cross-validation R2 of > 0.1 and specify this within the arguments so all mismatching data can be discarded. Another user may only want to keep genes on a certain chromosome or find gene names for certain ENSG ids. This method will mainly focus on filtering the output from the first part and will be primarily authored by Shreya Wadhwa. Main documentation, mentorship, and overall maintenance for the project will be performed by Angela Andaleon.
