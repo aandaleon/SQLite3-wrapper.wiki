@@ -43,7 +43,7 @@ The PrediXcan models are stored as .db files, with most models available at [pre
 * 3/19
   * Querying with Python examples
     * "Homework"
-      * Write Python examples to query multiple genes (CETP, PSRC1) for their SNPs and weights and output a .csv
+      * Write Python examples to query multiple genes (APOE, PSRC1) for their SNPs and weights and output a .csv
       * Write PowerPoint
       * Pseudocode
 * 3/26
