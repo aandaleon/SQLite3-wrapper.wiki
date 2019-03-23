@@ -1,6 +1,6 @@
 ## Overview
 
-Current methods of querying data from PrediXcan gene expression prediction models are tedious by command line and hard-coded in Python. Our project seeks to ease the process of .db file querying by specifying user inputs, such at R2 to filter genes by or a list of genes to query and output a user-readable .csv file for parsing. Our method is written in Python3, requires the libraries `argparse`, `sqlite3` and `pandas` and is operated through the command line.
+Current methods of querying data from PrediXcan gene expression prediction models are tedious by command line and hard-coded in Python. Our project seeks to ease the process of .db file querying by specifying user inputs, such as R2 to filter genes by or a list of genes to query and output a user-readable .csv file for parsing. Our method is written in Python3, requires the libraries `argparse`, `sqlite3` and `pandas` and is operated through the command line.
 
 ## Context
 
