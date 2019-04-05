@@ -52,20 +52,19 @@ The PrediXcan models are stored as .db files, with most models available at [pre
     * Querying with Python examples (finish if not already completed)
   * Pseudocode
   * Create main methods
-  * Introduce example/testing data
 * 4/2
-  * **Group presentation**
-    * Describe main methods
-  * Finish main methods
+  * Continue main methods
 * 4/9
   * **Repo check #2**
     * Main methods
-  * Break the program with more data
+  * Finish up main methods
+  * Make example data
   * Begin the app note draft
 * 4/16
   * **Repo check #3**
-    * Main methods fortified with more data
-  * Polish methods
+    * Main methods
+    * Example data
+  * Debug methods
   * Continue and finish app note draft
 * 4/23
   * **App note draft**
